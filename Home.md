@@ -1,6 +1,6 @@
-Página de inicio de nuestra ❀_Wiki_ ❀
+Página de inicio de nuestra ❀**Wiki**❀
 
-❉ [Objetivos y criterios de éxito](https://gitlab.inf.utfsm.cl/christian.ossa/inf236-2023-2-grupo-18/-/wikis/Objetivos-y-criterios-de-%C3%A9xito)\
+❉ [Objetivos y criterios de éxito](https://github.com/GibioNewz/INF225-2024-1-Grupo-1/wiki/Objetivos-y-Criterios-de-%C3%A9xito)\
 ❉ [Actores relevantes](https://gitlab.inf.utfsm.cl/christian.ossa/inf236-2023-2-grupo-18/-/wikis/Actores-relevantes)\
 ❉ [Diagrama de contexto](https://gitlab.inf.utfsm.cl/christian.ossa/inf236-2023-2-grupo-18/-/wikis/Diagrama-de-contexto)\
 ❉ [Modelo de dominio](https://gitlab.inf.utfsm.cl/christian.ossa/inf236-2023-2-grupo-18/-/wikis/Modelo-de-dominio)\
