@@ -3,10 +3,5 @@ Página de inicio de nuestra ❀**Wiki**❀
 ❉ [Objetivos y criterios de éxito](https://github.com/GibioNewz/INF225-2024-1-Grupo-1/wiki/Objetivos-y-Criterios-de-%C3%A9xito)\
 ❉ [Actores relevantes](https://github.com/GibioNewz/INF225-2024-1-Grupo-1/wiki/Actores-relevantes)\
 ❉ [Diagrama de contexto](https://gitlab.inf.utfsm.cl/christian.ossa/inf236-2023-2-grupo-18/-/wikis/Diagrama-de-contexto)\
-❉ [Modelo de dominio](https://gitlab.inf.utfsm.cl/christian.ossa/inf236-2023-2-grupo-18/-/wikis/Modelo-de-dominio)\
-❉ [Avances entrega 3  ](https://gitlab.inf.utfsm.cl/christian.ossa/inf236-2023-2-grupo-18/-/wikis/Evidencia-avances-(entrega-3))  
-❉ [Diagramas de secuencia  ](https://gitlab.inf.utfsm.cl/christian.ossa/inf236-2023-2-grupo-18/-/wikis/Diagrama-de-secuencia)  
-❉ [Avances entrega 4  ](https://gitlab.inf.utfsm.cl/christian.ossa/inf236-2023-2-grupo-18/-/wikis/Evidencia-avances-(entrega-4))  
-❉ [Avances entrega 5  ](https://gitlab.inf.utfsm.cl/christian.ossa/inf236-2023-2-grupo-18/-/wikis/Evidencia-avances-(entrega-5))  
-❉ [Avances entrega 6-7  ](https://gitlab.inf.utfsm.cl/christian.ossa/inf236-2023-2-grupo-18/-/wikis/Evidencia-avances-(entrega-6-7))  
-❉ [Resultados del proyecto  ](https://gitlab.inf.utfsm.cl/christian.ossa/inf236-2023-2-grupo-18/-/wikis/Resultado-del-proyecto)  
+❉ [Modelo de dominio](https://gitlab.inf.utfsm.cl/christian.ossa/inf236-2023-2-grupo-18/-/wikis/Modelo-de-dominio)\ 
+❉ [Proceso descrito por el cliente ](https://gitlab.inf.utfsm.cl/christian.ossa/inf236-2023-2-grupo-18/-/wikis/Diagrama-de-secuencia)   
