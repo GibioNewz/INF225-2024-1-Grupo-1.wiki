@@ -1,3 +1,5 @@
+Se presentan los nuevos objetivos y criterios de éxito en base a los nuevos requerimientos del cliente:
+
 
 * Derivación automática de las solicitudes hacia los supervisores.
 * Generar informes trimestrales a partir de los créditos efectuados, para el analista de datos.
