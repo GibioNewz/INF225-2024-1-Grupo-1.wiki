@@ -1,3 +1,5 @@
+Se actualizan a los nuevos cargos dentro de la financiera, siendo los nuevos agentes el supervisor de créditos, el analista de datos y el gerente:
+
 * **Clientes:** Solicitan un préstamo en UF y pueden conocer rápidamente el valor de sus cuotas de préstamo.
 
 * **Ejecutivo Financiero:** persona que gestiona los créditos con los clientes, además esté
