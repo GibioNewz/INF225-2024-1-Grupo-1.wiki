@@ -5,3 +5,4 @@ Página de inicio de nuestra ❀**Wiki**❀
 * [Diagrama de contexto](https://github.com/GibioNewz/INF225-2024-1-Grupo-1/wiki/Diagrama-de-contexto)
 * [Modelo de dominio](https://github.com/GibioNewz/INF225-2024-1-Grupo-1/wiki/Modelo-de-dominio)
 * [Proceso descrito por el cliente ](https://github.com/GibioNewz/INF225-2024-1-Grupo-1/wiki/Proceso-descrito-por-el-cliente) 
+* [Loadtest ](https://github.com/GibioNewz/INF225-2024-1-Grupo-1/wiki/loadtest) 
